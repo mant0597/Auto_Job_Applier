@@ -1,0 +1,8 @@
+langgraph
+langchain
+playwright
+python-dotenv
+chromadb
+sentence-transformers
+pypdf
+langchain-community

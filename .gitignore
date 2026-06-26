@@ -1,0 +1,52 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Local configuration files (secrets)
+.env
+.env.local
+
+# Local vector database files
+.chroma_db/
+
+# Local mock resume
+resume.pdf
+
+# Project learning, architecture and decision logs (as requested)
+architecture.md
+learning_journal.md
+engineering_decisions.md
+
