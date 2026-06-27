@@ -6,3 +6,4 @@ chromadb
 sentence-transformers
 pypdf
 langchain-community
+langchain-groq

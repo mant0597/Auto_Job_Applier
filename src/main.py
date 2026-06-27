@@ -1,3 +1,7 @@
+from dotenv import load_dotenv
+# Load environment variables from private .env file
+load_dotenv()
+
 from src.graph import create_graph
 from src.state import ApplicationState
 
